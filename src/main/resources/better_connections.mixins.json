@@ -1,0 +1,15 @@
+{
+    "required": true,
+    "package": "com.skd.betterconnections.mixin",
+    "compatibilityLevel": "JAVA_21",
+    "mixins": [
+        "BlockItemMixin",
+        "FenceBlockMixin",
+        "PaneBlockMixin",
+        "SlabBlockMixin",
+        "WallBlockMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}
