@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "better_connections",
+	"version": "${version}",
+	"name": "Better Connections",
+	"description": "Connects Fences, Walls, and Iron Bars together. Based on BetterWalls by Lemonnik6484 and JX_Snack.",
+	"authors": [
+		"skd"
+	],
+	"contributors": [
+		"Lemonnik6484",
+		"JX_Snack"
+	],
+	"license": "AGPL-3.0-only",
+	"icon": "better_connections.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.skd.betterconnections.BetterConnections"
+		],
+		"client": [
+			"com.skd.betterconnections.BetterConnectionsClient"
+		]
+	},
+	"mixins": [
+		"better_connections.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.2",
+		"java": ">=25"
+	}
+}
